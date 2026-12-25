@@ -71,7 +71,7 @@ jobs:
           cache: false
           build-warnings: warn
       - name: dependencies
-        uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347 # v2.90.17
+        uses: taiki-e/install-action@796b71f44efba433c90f3fb578eeb2fc2e0c364c # v2.91.2
         with:
           tool: cross
       - name: build
@@ -114,7 +114,7 @@ jobs:
         with:
           merge-multiple: true
       - name: publish # zizmor: ignore[superfluous-actions]
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           files: "${{ env.BIN }}-linux-*"
           generate_release_notes: true
